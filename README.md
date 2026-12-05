@@ -7,3 +7,5 @@ Página de vendas do Elite 360 System AI (Governança & Inteligência Comercial)
 - Preço: R$ 19,90 pagamento único (Lote Pioneiro, primeiros 100 acessos), garantia de 7 dias
 
 Para editar, é só pedir ao Muse: ele edita aqui e o deploy na Vercel atualiza.
+
+- Deploy: conectado à Vercel em 2026-12-05, cada push na main atualiza o site no ar.
